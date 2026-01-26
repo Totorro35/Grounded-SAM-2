@@ -6,7 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "groundingdino"
 version = "0.1.0"
 description = "open-set object detector"
-readme = "README.md"
 authors = [
   { name = "International Digital Economy Academy" },
   { name = "Shilong Liu" }
